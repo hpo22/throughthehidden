@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ocean
+  m_Shader: {fileID: -6465566751694194690, guid: a55a875a4e87344f78b5d35e13a0ea80, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: _second_normal
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _foam:
+        m_Texture: {fileID: 2800000, guid: b3b8d2dffb4be496aa7999702bb0ecef, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _main_normal:
+        m_Texture: {fileID: 2800000, guid: 94f597d5f319d42f4a7bd64b60a8ab6f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _second_normal:
+        m_Texture: {fileID: 2800000, guid: 93d79534006634aba8f59999892b01f6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _clamp_max: 0.5
+    - _clamp_max_1: 4.02
+    - _depth: 1
+    - _displacement: 0.01
+    - _fadeamount: -0.01
+    - _foam_depth: 1.7
+    - _foam_strength: 0.2
+    - _foam_tile: 25
+    - _foamcutoff: 1.5
+    - _foamscale: 100
+    - _foamspeed: 0.03
+    - _normal_strength: 1
+    - _rippledensity: 5
+    - _rippleslimness: 18
+    - _ripplespeed: 2.42
+    - _smoothness: 1
+    - _strength: 1
+    - _wavespeed: 35
+    m_Colors:
+    - _deep_color: {r: 0.0075649684, g: 0.17189299, b: 0.3207547, a: 1}
+    - _foamcolor: {r: 1.3184432, g: 1.3184432, b: 1.3184432, a: 1}
+    - _ripplecolor: {r: 0.928377, g: 1.7761226, b: 1.9486724, a: 0}
+    - _shallow_color: {r: 0.6796771, g: 1.6476862, b: 1.871319, a: 0.5529412}
+    - _uv: {r: 0.36, g: 0.18, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &625930270524492146
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 10

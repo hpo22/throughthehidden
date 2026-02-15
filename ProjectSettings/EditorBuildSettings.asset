@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 55daccc09a3b69647bbab145b54a3ab3
   - enabled: 1
-    path: Assets/Scenes/khinbong.unity
+    path: Assets/Scenes/final.unity
     guid: d1197274c5e44164e891076aa3dcbf1b
   - enabled: 1
     path: Assets/Scenes/user_login.unity
